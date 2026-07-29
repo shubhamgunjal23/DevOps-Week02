@@ -1,8 +1,8 @@
 # DevOps Week 2
 
-## Project
+## Project Title
 
-This project demonstrates Git and GitHub workflow.
+Demonstrates Git and GitHub workflow.
 
 ## Files
 
@@ -11,6 +11,20 @@ This project demonstrates Git and GitHub workflow.
 - script.js
 - README.md
 - .gitignore
+
+## Technologies used
+Git
+GitHub
+
+## Git workflow followed
+git init
+git add .
+git commit -m "Message"
+git push
+
+## Branches created
+feature-homepage
+feature css
 
 ## Author
 
